@@ -1,0 +1,8 @@
+,# masaistudio-site-generator テンプレート・ファイル
+
+#+LANGUAGE: ja
+
+* 最小セットアップテンプレート（chi-ruby-plugin.el 未使用時用）
+,# プラグインを導入しない場合の簡易フォールバック定義です。
+,# HTMLの <ruby> タグやルビ辞書連携を使いたい場合は、chi-ruby-plugin.el の導入をおすすめします。
+#+MACRO: r (eval (if (string-match "^\\([^_]+\\)_\\(.+\\)$" $1) (format "%s(%s)" (match-string 1 $1) (match-string 2 $1)) $1))
